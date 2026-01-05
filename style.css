@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: sans-serif;
+  overflow: hidden;
+  background: #87ceeb; /* 天空藍 */
+}
+canvas {
+  border: 2px solid #333;
+  background: #fff;
+}
+.hint {
+  position: absolute;
+  top: 10px;
+  font-size: 14px;
+  color: #333;
+}
